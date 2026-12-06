@@ -1,6 +1,3 @@
--- MossWare: client-side Roblox UI library.
--- Place this source in a ModuleScript named MossWare and require it from a LocalScript.
-
 local Players = game:GetService("Players")
 local UserInputService = game:GetService("UserInputService")
 
